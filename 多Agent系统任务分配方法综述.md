@@ -2,8 +2,6 @@
 
 1、完全集中式
 
-[完全集中式](https://github.com/15736873400/TaskAllocation/blob/master/a.jpg)
-
 2、分布式
 
 3、分散式
