@@ -6,15 +6,9 @@
 
 2、分布式
 
-![](https://github.com/15736873400/TaskAllocation/blob/master/b.jpg)
-
 3、分散式
 
-![](https://github.com/15736873400/TaskAllocation/blob/master/c.jpg)
-
 4、混合式（或联邦式）
-
-![](https://github.com/15736873400/TaskAllocation/blob/master/d.jpg)
 
 分散式可看作分布式的一种特殊情况 , 又称完全分布
 式 ,即 Agent 完全根据对环境的感知而非显式通信的方式
